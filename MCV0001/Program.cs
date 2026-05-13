@@ -1,3 +1,5 @@
+using MCV0001.DbContexts;
+
 namespace MCV0001
 {
     public class Program
@@ -8,6 +10,7 @@ namespace MCV0001
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
+            builder.Services.AddDbContext<GYMDbContext>();
 
             var app = builder.Build();
 
