@@ -2,7 +2,7 @@ using System.Diagnostics;
 using MCV0001.Models;
 using Microsoft.AspNetCore.Mvc;
 
-namespace MCV0001.Controllers
+namespace MVC0001.Controllers
 {
     public class HomeController : Controller
     {
